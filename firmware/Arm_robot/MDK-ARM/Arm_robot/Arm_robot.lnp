@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"arm_robot\startup_stm32f103xb.o"
+"arm_robot\main.o"
+"arm_robot\stm32f1xx_it.o"
+"arm_robot\stm32f1xx_hal_msp.o"
+"arm_robot\stm32f1xx_hal_gpio_ex.o"
+"arm_robot\stm32f1xx_hal_i2c.o"
+"arm_robot\stm32f1xx_hal.o"
+"arm_robot\stm32f1xx_hal_rcc.o"
+"arm_robot\stm32f1xx_hal_rcc_ex.o"
+"arm_robot\stm32f1xx_hal_gpio.o"
+"arm_robot\stm32f1xx_hal_dma.o"
+"arm_robot\stm32f1xx_hal_cortex.o"
+"arm_robot\stm32f1xx_hal_pwr.o"
+"arm_robot\stm32f1xx_hal_flash.o"
+"arm_robot\stm32f1xx_hal_flash_ex.o"
+"arm_robot\stm32f1xx_hal_exti.o"
+"arm_robot\stm32f1xx_hal_tim.o"
+"arm_robot\stm32f1xx_hal_tim_ex.o"
+"arm_robot\stm32f1xx_hal_uart.o"
+"arm_robot\system_stm32f1xx.o"
+--strict --scatter "Arm_robot\Arm_robot.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Arm_robot.map" -o Arm_robot\Arm_robot.axf

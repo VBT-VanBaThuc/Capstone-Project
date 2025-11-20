@@ -1,0 +1,47 @@
+rows:
+  - display_name: "Dãy A"
+    drawers:
+      
+ 
+      - display_name: "Ngăn 04"
+        aruco_id: 11
+        approach_pose: [90, 174.0, 180.0]
+      - display_name: "Ngăn 03"
+        aruco_id: 12
+        approach_pose: [480.0, 410.0, 180.0]
+      - display_name: "Ngăn 02"
+        aruco_id: 10
+        approach_pose: [480.0, 410.0, 180.0]
+      - display_name: "Ngăn 01"
+        aruco_id: 9
+        approach_pose: [90, 174.0, 180.0]
+
+  - display_name: "Dãy B"
+    drawers:
+      - display_name: "Ngăn 04"
+        aruco_id: 14
+        approach_pose: [112.0, 266.0, 0.0]
+      - display_name: "Ngăn 03"
+        aruco_id: 7
+        approach_pose: [112.0, 246.0, 0.0]
+      - display_name: "Ngăn 02"
+        aruco_id: 15
+        approach_pose: [850.0, 670.0, 90.0]
+      - display_name: "Ngăn 01"
+        aruco_id: 16
+        approach_pose: [112.0, 266.0, 0.0]
+
+  - display_name: "Dãy C"
+    drawers:
+      - display_name: "Ngăn 04"
+        aruco_id: 17
+        approach_pose: [120.0, 950.0, -90.0]
+      - display_name: "Ngăn 03"
+        aruco_id: 18
+        approach_pose: [112.0, 266.0, 0.0]
+      - display_name: "Ngăn 02"
+        aruco_id: 19
+        approach_pose: [850.0, 670.0, 90.0]
+      - display_name: "Ngăn 04"
+        aruco_id: 20
+        approach_pose: [112.0, 266.0, 0.0]
